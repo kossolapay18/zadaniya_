@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #d9efff;
+    font-family: Arial, sans-serif;
+}
+
+.landscape {
+    position: relative;
+    width: min(900px, 96vw);
+    height: 560px;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #8ed5f2 0%,
+        #d7f3ff 76%,
+        #8bcf69 76%
+    );
+    border: 8px solid #fff;
+    border-radius: 18px;
+}
+
+.sun {
+    position: absolute;
+    top: 48px;
+    right: 95px;
+    width: 86px;
+    height: 86px;
+    border-radius: 50%;
+    background: #ffd34e;
+    box-shadow: 0 0 0 12px rgba(255, 211, 78, 0.2);
+}
+
+.house {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    bottom: 74px;
+    width: 390px;
+    height: 340px;
+    transform: translateX(-50%);
+}
+
+.chimney {
+    position: absolute;
+    z-index: 1;
+    top: 5px;
+    right: 65px;
+    width: 55px;
+    height: 125px;
+    background: #a94f42;
+    border: 5px solid #71382f;
+    border-bottom: 0;
+}
+
+.roof {
+    position: absolute;
+    z-index: 2;
+    top: -25px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 195px solid transparent;
+    border-right: 195px solid transparent;
+    border-bottom: 160px solid #c93636;
+}
+
+.wall {
+    position: absolute;
+    z-index: 1;
+    left: 45px;
+    bottom: 0;
+    width: 300px;
+    height: 205px;
+    background: #f2c078;
+    border: 6px solid #a86d3c;
+    box-shadow: inset 0 0 0 5px rgba(255, 255, 255, 0.18);
+}
+
+.round-window {
+    position: absolute;
+    top: 62px;
+    width: 76px;
+    height: 76px;
+    overflow: hidden;
+    border: 7px solid #fff4d8;
+    border-radius: 50%;
+    background: #70c9e8;
+    box-shadow: 0 0 0 3px #8d5c38;
+}
+
+.left-window {
+    left: 20px;
+}
+
+.right-window {
+    right: 20px;
+}
+
+.window-cross {
+    position: absolute;
+    display: block;
+    background: #fff4d8;
+}
+
+.window-cross.vertical {
+    top: 0;
+    left: 50%;
+    width: 5px;
+    height: 100%;
+    transform: translateX(-50%);
+}
+
+.window-cross.horizontal {
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    transform: translateY(-50%);
+}
+
+.door {
+    position: absolute;
+    bottom: 0;
+    left: 105px;
+    width: 78px;
+    height: 125px;
+    background: #76503b;
+    border: 6px solid #fff0d1;
+    border-bottom: 0;
+    border-radius: 38px 38px 0 0;
+}
+
+.knob {
+    position: absolute;
+    top: 62px;
+    right: 9px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #ffd34e;
+}
+
+.step {
+    position: absolute;
+    z-index: 3;
+    bottom: -15px;
+    left: 136px;
+    width: 106px;
+    height: 15px;
+    background: #9b7659;
+    border-radius: 3px;
+}
+
+.grass {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 78px;
+    background: #65ad50;
+}
